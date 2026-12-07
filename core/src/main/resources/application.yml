@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: accessrag-core
+  datasource:
+    url: jdbc:postgresql://localhost:5432/accessrag
+    username: accessrag
+    password: accessrag
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
